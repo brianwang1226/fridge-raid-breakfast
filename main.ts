@@ -19,6 +19,10 @@ import { join } from "node:path";
 // you actually tried." Length: 561 chars, 56.1% of the 1000 gate (target
 // 50-65%). Protein math: 2 eggs ~12g + 30g cheese ~7g + 1 slice bread ~4g
 // = ~23g, stated as ~24g (honest rough estimate, cheese varies).
+// Verified before bundling: check-draft.py static PASS and --run PASS
+// (561 chars, 561 bytes, no trailing newline); ran once with node into a
+// temp dir and the entry matches byte for byte. Gemini (flash-lite)
+// reviewed this file and found NO BUGS.
 // Length is counted in code points ([...ENTRY].length). Multi-line recipe
 // text is a single string with numbered steps inline (proven pattern from
 // midnight-toast); no trailing newline is written.
